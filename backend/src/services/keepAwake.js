@@ -16,6 +16,10 @@ function inHours(range) {
 }
 
 function start() {
+  // O'CHIRILGAN: bepul Render soatlari (oyiga 750) bir nechta loyihaga umumiy.
+  // Doim uyg'oq turishi faqat Fatima Sadirkhanova serverida qoldirildi.
+  // Qayta yoqish uchun Render'da KEEP_AWAKE_FORCE=on qo'ying.
+  if ((process.env.KEEP_AWAKE_FORCE || '').trim().toLowerCase() !== 'on') return;
   const mode = (process.env.KEEP_AWAKE || '').trim().toLowerCase();
   // Faqat Render'ning bepul serverida kerak (mahalliy kompyuterda ishlamaydi)
   if (mode === 'off' || !config.publicUrl || !process.env.RENDER) return;
