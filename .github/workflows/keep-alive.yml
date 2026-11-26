@@ -2,9 +2,9 @@
 # UTC 04-21 = Toshkent 09:00-02:00 (oyiga ~540 soat, bepul 750 soat chegarasiga sig'adi)
 name: Serverni uyg'oq tutish
 
+# O'CHIRILGAN: jadval olib tashlandi — bepul Render soatlari tejaladi.
+# Endi faqat qo'lda ishga tushiriladi (Actions → Run workflow).
 on:
-  schedule:
-    - cron: '*/10 4-21 * * *'
   workflow_dispatch:
 
 jobs:
